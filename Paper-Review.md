@@ -1,0 +1,1 @@
+This page summarised the paper _"Using Human Visual System modeling for bio-inspired low level image processing"_
