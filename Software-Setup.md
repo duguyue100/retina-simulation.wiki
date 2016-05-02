@@ -12,12 +12,15 @@ Major `*nix` distributions have their default `Python` installations which are u
 _We assumed that you are using `Anaconda` as your `Python` distribution._
 
 + `OpenCV3`: follow the install instruction from [here](https://anaconda.org/menpo/opencv3)
+
    `OpenCV3` is the key `Python` package you need in order to run our code. Although it's possible to build `OpenCV3` from scratch through the source code, it's fairly complex if you are new to `*nix` systems. Note that this `Anaconda` binary build does not include `FFMEPG` support.
 
 + `FFMPEG`: follow the install instruction from [here](https://anaconda.org/soft-matter/ffmpeg)
+
    `FFMPEG` is a powerful solution to record, convert and stream audio and video. Although there are various way of install it from `*nix` distributions packaging systems. If you are looking for a safe play, you can straightaway use the build from `Anaconda`.
 
 + `PyAV`: follow the install instruction from [here](https://anaconda.org/soft-matter/pyav)
+
    `PyAV` is that package that wraps most `FFMPEG` functions and allows you to work with video files easily.
 
 
