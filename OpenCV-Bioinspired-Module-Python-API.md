@@ -1,0 +1,1 @@
+This page gives a full description on `Python` API of `OpenCV`'s `bioinspired` module.
