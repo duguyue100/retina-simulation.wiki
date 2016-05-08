@@ -1,6 +1,15 @@
 This page is the documentation of `simretina` package.
 
+### `__init___`
+
+Public variables:
++ `package_path`: current absolute path of the package
++ `package_data_path`: absolute path to builtin data directory.
+
 ### `dataset` Module
+
+This module contains APIs that call builtin testing images and videos.
+Some utility functions are on the way.
 
 + `dataset.get_image(image_path, color=True, size=True)`
    ```
