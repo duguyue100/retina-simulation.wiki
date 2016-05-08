@@ -69,3 +69,24 @@ This page is the documentation of `simretina` package.
     size : tuple
         size of the frame (optional).
    ```
+
++ `dataset.get_yuhuang(color=True, size=True)`
+   ```
+    Get Yuhuang Hu's photo.
+
+    Parameters
+    ----------
+    color : bool
+        if color is True then return a color frame with BGR encoding.
+        if color is False then return a grey scale frame.
+    size : bool
+        if size is True then return the size of the frame.
+        if size is False then just return the frame.
+
+    Returns
+    -------
+    frame : numpy.ndarray
+        a frame that contains Yuhuang Hu's photo.
+    size : tuple
+        size of the frame (optional).
+   ```
