@@ -25,6 +25,29 @@ This page is the documentation of `simretina` package.
         size of the frame (optional).
    ```
 
++ `dataset.get_video(vid_path, color=True, size=True)`
+   ```
+    Get video by given video path.
+
+    Parameters
+    ----------
+    image_path : string
+        target image absolute path
+    color : bool
+        if color is True then return color frames with BGR encoding.
+        if color is False then return grey scale frames.
+    size : bool
+        if size is True then return the size of the frame.
+        if size is False then just return the frame.
+
+    Returns
+    -------
+    frames : list
+        a list of frames that contains the video
+    size : tuple
+        size of the frame (optional).
+   ```
+
 + `dataset.get_lenna(color=True, size=True)`
    ```
     Get Lenna image.
@@ -87,6 +110,54 @@ This page is the documentation of `simretina` package.
     -------
     frame : numpy.ndarray
         a frame that contains Yuhuang Hu's photo.
+    size : tuple
+        size of the frame (optional).
+   ```
+
++ `dataset.get_horse_riding(color=True, size=True)`
+   ```
+    Get Horse Riding video sequence.
+
+    The video is retrieved from UCF-101 dataet which is
+    available from [here](crcv.ucf.edu/data/UCF101.php)
+
+    Parameters
+    ----------
+    color : bool
+        if color is True then return color frames with BGR encoding.
+        if color is False then return grey scale frames.
+    size : bool
+        if size is True then return the size of the frame.
+        if size is False then just return the frame.
+
+    Returns
+    -------
+    frame : list
+        list of frames that contains Horse Riding video.
+    size : tuple
+        size of the frame (optional).
+   ```
+
++ `dataset.get_taichi(color=True, size=True)`
+   ```
+    Get Tai Chi video sequence.
+
+    The video is retrieved from UCF-101 dataet which is
+    available from [here](crcv.ucf.edu/data/UCF101.php)
+
+    Parameters
+    ----------
+    color : bool
+        if color is True then return color frames with BGR encoding.
+        if color is False then return grey scale frames.
+    size : bool
+        if size is True then return the size of the frame.
+        if size is False then just return the frame.
+
+    Returns
+    -------
+    frame : list
+        list of frames that contains Tai Chi video.
     size : tuple
         size of the frame (optional).
    ```
