@@ -1,0 +1,1 @@
+This page shows a concrete video example of OpenCV bio-inspired model.
