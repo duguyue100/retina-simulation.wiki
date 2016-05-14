@@ -10,7 +10,7 @@ and the third column presents Magno frames.
 
 The `retina` model settings are as follows:
 
-```json
+```
 Current Retina instance setup :
 OPLandIPLparvo{
 	 colorMode : 1
