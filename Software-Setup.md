@@ -19,10 +19,9 @@ _We assumed that you are using `Anaconda` as your `Python` distribution._
 
    `FFMPEG` is a powerful solution to record, convert and stream audio and video. Although there are various way of install it from `*nix` distributions packaging systems. If you are looking for a safe play, you can straightaway use the build from `Anaconda`.
 
-+ `PyAV`: follow the install instruction from [here](https://anaconda.org/soft-matter/pyav)
++ `MoviePy`: install by `pip install moviepy`
 
-   `PyAV` is that package that wraps most `FFMPEG` functions and allows you to work with video files easily.
-
+   `MoviePy` provides a set of tools that allow you to edit videos, we start to use this instead of `PyAV` for better compatiablility.
 
 ## Developer Guide
 
